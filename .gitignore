@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+
+# 本地运行产物
+backups/
+selftest_out/
+*.bgmtool.json
+*.bgmtool2.json
+
+# 绝不提交游戏数据
+*.nds
+*.sav
+*.dsv
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# 编辑器/系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

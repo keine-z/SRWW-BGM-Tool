@@ -1,0 +1,8 @@
+numpy
+soundfile
+keystone-engine
+capstone
+
+# 可选：soundfile 读取失败时的 MP3 兜底解码器
+miniaudio
+av
