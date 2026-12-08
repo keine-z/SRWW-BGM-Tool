@@ -62,6 +62,13 @@ pip install -r requirements.txt
 把下一块音频读进主 RAM 乒乓缓冲，ARM7 用 TM2 计时重编程 SPU 通道 13。播放器
 代码是手写 ARM 汇编，追加在 `arm7.bin` 末尾并搬进游戏不占用的主 RAM。
 
+## 贡献者
+
+- [keine-z](https://github.com/keine-z)
+- Qwen
+
+完整署名见 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
+
 ## 许可证
 
 本项目以 [Mozilla Public License 2.0](LICENSE) 发布。
